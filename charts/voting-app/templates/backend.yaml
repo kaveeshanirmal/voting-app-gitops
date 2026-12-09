@@ -41,7 +41,7 @@ spec:
             limits: { cpu: "400m", memory: "256Mi" }
           readinessProbe:
             exec:
-              command: ["pq_isready", "-U", "postgres"]
+              command: ["pg_isready", "-U", "postgres"]
             initialDelaySeconds: 5
             periodSeconds: 5
           volumeMounts:
