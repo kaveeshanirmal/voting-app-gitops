@@ -1,0 +1,28 @@
+fullnameOverride: argocd
+configs:
+  cm:
+    timeout.reconciliation: "30s"
+  params:
+    server.insecure: true
+dex:
+  enabled: false
+notifications:
+  enabled: false
+applicationSet:
+  enabled: false
+controller:
+  resources:
+    requests: { cpu: "50m", memory: "128Mi" }
+    limits: { cpu: "300m", memory: "384Mi" }
+  repoServer:
+    resources:
+      requests: { cpu: "25m", memory: "64Mi" }
+      limits: { cpu: "200m", memory: "256Mi" }
+  server:
+    resources:
+      requests: { cpu: "25m", memory: "64Mi" }
+      limits: { cpu: "200m", memory: "192Mi" }
+  redis:
+    resources:
+      requests: { cpu: "25m", memory: "32Mi" }
+      limits: { cpu: "100m", memory: "96Mi" }
