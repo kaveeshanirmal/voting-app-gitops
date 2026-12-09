@@ -1,7 +1,7 @@
 vote:
   replicas: 2
   image:
-    repository: dockerexamples/examplevotingapp_vote
+    repository: dockersamples/examplevotingapp_vote
     tag: "latest"
     pullPolicy: IfNotPresent
   optionA: "Amal"
@@ -11,14 +11,14 @@ vote:
 result:
   replicas: 1
   image:
-    repository: dockerexamples/examplevotingapp_result
+    repository: dockersamples/examplevotingapp_result
     tag: "latest"
   hostname: "result.k8s.local"
 
 worker:
   replicas: 1
   image:
-    repository: dockerexamples/examplevotingapp_worker
+    repository: dockersamples/examplevotingapp_worker
     tag: "latest"
 
 redis:
