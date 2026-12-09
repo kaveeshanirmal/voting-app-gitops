@@ -11,7 +11,7 @@ spec:
   selector:
     app: db
 ---
-apiVersion: v1
+apiVersion: apps/v1
 kind: StatefulSet
 metadata:
   name: db

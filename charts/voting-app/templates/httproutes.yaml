@@ -23,7 +23,7 @@ metadata:
   name: result-route
 spec:
   parentRefs:
-    - name: {{ .Values.gateway.namespace }}
+    - name: {{ .Values.gateway.name }}
       namespace: {{ .Values.gateway.namespace }}
   hostnames:
     - {{ .Values.result.hostname | quote }}

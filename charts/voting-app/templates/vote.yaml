@@ -10,7 +10,7 @@ spec:
   selector:
     app: vote
 ---
-apiVersion: v1
+apiVersion: policy/v1
 kind: PodDisruptionBudget
 metadata:
   name: vote-pdb
