@@ -110,6 +110,6 @@ spec:
           image: "{{ .Values.worker.image.repository }}:{{ .Values.worker.image.tag }}"
           resources:
             requests: { cpu: "50m", memory: "96Mi" }
-            limit: { cpu: "250m" , memory: "256Mi" }
+            limits: { cpu: "250m" , memory: "256Mi" }
 
 

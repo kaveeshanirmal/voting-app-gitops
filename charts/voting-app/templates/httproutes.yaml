@@ -32,6 +32,6 @@ spec:
         - path:
             type: PathPrefix
             value: /
-          backendRefs:
-            - name: result
-              port: 80
+      backendRefs:
+        - name: result
+          port: 80
