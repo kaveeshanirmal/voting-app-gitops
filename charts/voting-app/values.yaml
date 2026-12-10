@@ -1,37 +1,31 @@
 vote:
   replicas: 2
   image:
-    repository: dockersamples/examplevotingapp_vote
-    tag: "latest"
+    repository: ghcr.io/kaveeshanirmal/vote
+    tag: "05b2fbd"
     pullPolicy: IfNotPresent
   optionA: "Amal"
   optionB: "Kamal"
   hostname: "vote.k8s.local"
-
 result:
   replicas: 1
   image:
     repository: dockersamples/examplevotingapp_result
     tag: "latest"
   hostname: "result.k8s.local"
-
 worker:
   replicas: 1
   image:
     repository: dockersamples/examplevotingapp_worker
     tag: "latest"
-
 redis:
   image: "redis:7-alpine"
-
 db:
   image: "postgres:15-alpine"
   storageSize: "1Gi"
   user: "postgres"
   password: "postgres"
   database: "postgres"
-
 gateway:
   name: "traefik-gateway"
   namespace: "traefik"
-
