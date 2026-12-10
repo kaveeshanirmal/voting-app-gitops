@@ -2,7 +2,7 @@ vote:
   replicas: 2
   image:
     repository: ghcr.io/kaveeshanirmal/vote
-    tag: "205232f"
+    tag: "fa3ac4d"
     pullPolicy: IfNotPresent
   optionA: "Amal"
   optionB: "Kamal"
